@@ -29,7 +29,6 @@ public interface CustomerRestClient {
     }
 
     default List<Customer> getDefaultCustomers(Exception e) {
-        System.out.println("FALLBACK getAllCustomers : " + e);
         return List.of();
     }
 }
